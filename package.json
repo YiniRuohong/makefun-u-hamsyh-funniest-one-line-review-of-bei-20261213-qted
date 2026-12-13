@@ -1,0 +1,13 @@
+{
+  "name": "makefun-u-hamsyh-funniest-one-line-review-of-bei-20261213-fy8r",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes a one-line product review of being human to the make.fun bounty artifact.",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
